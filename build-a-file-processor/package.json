@@ -1,6 +1,6 @@
 {
   "name": "build-a-file-processor",
-   "type": "commonjs",
+   "type": "module",
   "version": "0.0.1",
   "description": "",
   "main": "server.js",

@@ -3,5 +3,5 @@
 //JavaScript in a browser can’t touch your files, but in Node, fs lets your code read, write and manage them directly.
 import fs from "node:fs"
 
-const buf2 = Buffer.alloc(8, 0xff)
-console.log(buf2)
+const decoded = Buffer.from("ZnJlZUNvZGVDYW1w", "base64").toString("utf8")
+console.log(decoded)

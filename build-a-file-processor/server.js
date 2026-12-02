@@ -3,5 +3,5 @@
 //JavaScript in a browser can’t touch your files, but in Node, fs lets your code read, write and manage them directly.
 import fs from "node:fs"
 
-const buf = Buffer.from("Hello, Node!")
-console.log(buf)
+const buf2 = Buffer.alloc(8, 0xff)
+console.log(buf2)
